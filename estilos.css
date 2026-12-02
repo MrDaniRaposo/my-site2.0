@@ -1,0 +1,313 @@
+
+.sacola
+{
+    background-image: url(../img/sacola.png);
+    background-repeat: no-repeat;
+    background-position: top right;
+    font-size: 14px;
+    padding-right: 35px;
+    text-align: right;
+    width: 140px;
+    padding-top: 8px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.menu-opcoes
+{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.menu-opcoes ul
+{
+    font-size: 15px;
+}
+
+.menu-opcoes a
+{
+    color: #003366;
+}
+
+.menu-opcoes ul li
+{
+    display: inline;
+    margin-left: 20px;
+}
+
+body
+{
+    color: #333333;
+    font-family: "Lucida Sans Unicode", "Lucida Grande", "sans-serif";
+}
+
+.container
+{
+    margin: 0 auto;
+    width: 940px;
+}
+
+header
+{
+    position: relative;
+}
+
+
+/* =========================================
+   BUSCA E MENU DE DEPARTAMENTOS
+   ========================================= */
+
+.busca,
+.menu-departamentos
+{
+    float: left;
+}
+
+
+/* =========================================
+   BUSCA
+   ========================================= */
+
+.busca
+{
+    margin-bottom: 10px;
+}
+
+.busca h2
+{
+    margin: 0;
+    font-size: 16px;
+}
+
+.busca form
+{
+    margin-top: 10px;
+}
+
+.busca input
+{
+    width: 160px;
+    height: 25px;
+}
+
+.busca button
+{
+    height: 31px;
+}
+
+
+/* =========================================
+   MENU DE DEPARTAMENTOS
+   ========================================= */
+
+.menu-departamentos
+{
+    clear: left;
+    width: 200px;
+    margin-right: 10px;
+    background-color: #dcdcdc;
+}
+
+.menu-departamentos h2
+{
+    font-size: 16px;
+    margin: 0;
+    padding: 10px;
+}
+
+.menu-departamentos ul
+{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-departamentos li
+{
+    background-color: #ffffff;
+    padding: 8px;
+    border-bottom: 1px solid #cccccc;
+}
+
+.menu-departamentos a
+{
+    color: #333333;
+    text-decoration: none;
+}
+
+.menu-departamentos a:hover
+{
+    color: #007dc6;
+}
+
+
+/* =========================================
+   TRANSFORMAÇÃO DO TEXTO
+   ========================================= */
+
+.menu-departamentos
+{
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   DESTAQUE
+   ========================================= */
+
+.destaque
+{
+    margin-left: 220px;
+}
+
+.destaque img
+{
+    max-width: 100%;
+}
+
+
+/* =========================================
+   FORMULÁRIO DE BUSCA
+   ========================================= */
+
+.busca input[type=search]
+{
+    width: 170px;
+    padding: 5px;
+    border: 1px solid #cccccc;
+}
+
+
+/* =========================================
+   BOTÃO
+   ========================================= */
+
+.busca button
+{
+    padding: 5px 10px;
+    border: 1px solid #999999;
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+.busca button:hover
+{
+    background-color: #dddddd;
+}
+
+
+/* =========================================
+   PAINÉIS FLUTUANTES
+   ========================================= */
+
+.painel
+{
+    margin: 10px 0;
+    padding: 10px;
+    width: 445px;
+}
+
+.novidades
+{
+    float: left;
+    background-color: #F5DCDC;
+}
+
+.mais-vendidos
+{
+    float: right;
+    background-color: #DCDCF5;
+}
+
+.painel li
+{
+    display: inline-block;
+    vertical-align: top;
+    width: 140px;
+    margin: 2px;
+    padding-bottom: 10px;
+}
+
+.painel h2
+{
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.painel a
+{
+    color: #333;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+
+footer
+{
+    clear: both;
+    margin-top: 20px;
+    background-image: url(../img/fundo-rodape.png);
+}
+
+footer .container
+{
+    position: relative;
+    min-height: 100px;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+footer .container > img
+{
+    margin-top: 10px;
+}
+
+.social
+{
+    position: absolute;
+    top: 34px;
+    right: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.social li
+{
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.social a
+{
+    display: block;
+    width: 32px;
+    height: 32px;
+    text-indent: -9999px;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size: 32px 32px;
+}
+
+.social a[href*="facebook"]
+{
+    background-image: url(../img/facebook.png);
+}
+
+.social a[href*="x.com"]
+{
+    background-image: url(../img/x.png);
+}
+
+.social a[href*="instagram"]
+{
+    background-image: url(../img/instagram.png);
+}
